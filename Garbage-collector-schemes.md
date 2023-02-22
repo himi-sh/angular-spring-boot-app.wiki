@@ -1,4 +1,4 @@
-**Garbage collector schemes **
+**Garbage collector schemes**
 
 
 -XX:+UseParallelGC
